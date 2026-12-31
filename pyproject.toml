@@ -1,0 +1,14 @@
+[project]
+name = "ComfyUI-Gemini-ModelPicker"
+version = "1.0.0"
+description = "Model dropdown and refresh button for ComfyUI-Nanobanana (based on ComfyUI-Yvtou-Gemini by yvtouyvtou)."
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = ["requests>=2.28.0"]
+
+[project.urls]
+Repository = "https://github.com/7n7n-7n7n/ComfyUI-Gemini-ModelPicker"
+
+[tool.comfy]
+PublisherId = "REPLACE_WITH_YOUR_COMFY_REGISTRY_PUBLISHER_ID"
+DisplayName = "ComfyUI-Gemini-ModelPicker"
